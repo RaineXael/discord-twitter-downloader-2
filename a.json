@@ -1,0 +1,249 @@
+{
+    "channelId": "1495621085620731914",
+    "guildId": "1070194376980058153",
+    "id": "1495622500074127420",
+    "createdTimestamp": 1776654591340,
+    "type": 0,
+    "system": false,
+    "content": "https://bsky.app/profile/miranii.bsky.social/post/3mix6r2wpnk23",
+    "authorId": "267687811375693825",
+    "pinned": false,
+    "tts": false,
+    "nonce": null,
+    "embeds": [
+        {
+            "type": "rich",
+            "url": "https://bsky.app/profile/miranii.bsky.social/post/3mix6r2wpnk23",
+            "description": "A knight's notes on a doll",
+            "color": 1148414,
+            "timestamp": "2026-04-08T01:54:27.301000+00:00",
+            "fields": [
+                {
+                    "name": "Reposts",
+                    "value": "366",
+                    "inline": true
+                },
+                {
+                    "name": "Likes",
+                    "value": "1221",
+                    "inline": true
+                }
+            ],
+            "author": {
+                "name": "Mira (doomfist main) (@miranii.bsky.social)",
+                "url": "https://bsky.app/profile/miranii.bsky.social/post/3mix6r2wpnk23",
+                "icon_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:brpjidvnogq4iizg7z5qsajd/bafkreiakqrvbv3qptvr5ekmh4xsk53gi3xqvqlnfer565ovo2ufllmpm6m",
+                "proxy_icon_url": "https://images-ext-1.discordapp.net/external/aFt5B8UxjSzylURSL1nTMYb8wBUDlK264kCMw-2KWJ4/https/cdn.bsky.app/img/avatar/plain/did%3Aplc%3Abrpjidvnogq4iizg7z5qsajd/bafkreiakqrvbv3qptvr5ekmh4xsk53gi3xqvqlnfer565ovo2ufllmpm6m"
+            },
+            "image": {
+                "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:brpjidvnogq4iizg7z5qsajd/bafkreifxccq6z6wwx4h3ofvxzltg5spffigjldz6tisfu5etbottyc4nta",
+                "proxy_url": "https://images-ext-1.discordapp.net/external/Tr_Sc80vucU4FrV8Zx6BFiscW7w9poRJ95ORL1yjDmA/https/cdn.bsky.app/img/feed_fullsize/plain/did%3Aplc%3Abrpjidvnogq4iizg7z5qsajd/bafkreifxccq6z6wwx4h3ofvxzltg5spffigjldz6tisfu5etbottyc4nta",
+                "width": 1466,
+                "height": 2000,
+                "content_type": "image/webp",
+                "placeholder": "uRgCBQBW0KxmOGTqS4Pmlvx4yn/H",
+                "placeholder_version": 1,
+                "flags": 0
+            },
+            "footer": {
+                "text": "Bluesky",
+                "icon_url": "https://cdn.discordapp.com/assets/embeds/icons/bluesky.webp",
+                "proxy_icon_url": "https://images-ext-1.discordapp.net/external/UhwPvyV1O8aWxEr7ReZR9vptdtffdTbCAQ6JbCy9gA0/https/cdn.discordapp.com/assets/embeds/icons/bluesky.webp"
+            }
+        },
+        {
+            "type": "rich",
+            "url": "https://bsky.app/profile/miranii.bsky.social/post/3mix6r2wpnk23",
+            "image": {
+                "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:brpjidvnogq4iizg7z5qsajd/bafkreia6jz2htpdcmun4uf3zji5eavhjd2yywyrgl4ng4l3eob7dimftke",
+                "proxy_url": "https://images-ext-1.discordapp.net/external/XgHxRDgglZUBp7ZBwaUEc_QX6MIX0liVWGr0Uxfvjy8/https/cdn.bsky.app/img/feed_fullsize/plain/did%3Aplc%3Abrpjidvnogq4iizg7z5qsajd/bafkreia6jz2htpdcmun4uf3zji5eavhjd2yywyrgl4ng4l3eob7dimftke",
+                "width": 1652,
+                "height": 2000,
+                "content_type": "image/webp",
+                "placeholder": "dxgGDgLPwtVmebd2eJR4inaHQKIDJDo=",
+                "placeholder_version": 1,
+                "flags": 0
+            }
+        }
+    ],
+    "components": [],
+    "attachments": [],
+    "stickers": [],
+    "position": null,
+    "roleSubscriptionData": null,
+    "resolved": null,
+    "editedTimestamp": null,
+    "mentions": {
+        "everyone": false,
+        "users": [],
+        "roles": [],
+        "crosspostedChannels": [],
+        "repliedUser": null,
+        "members": [],
+        "channels": []
+    },
+    "webhookId": null,
+    "groupActivityApplicationId": null,
+    "applicationId": null,
+    "activity": null,
+    "flags": 0,
+    "reference": null,
+    "interactionMetadata": null,
+    "interaction": null,
+    "poll": null,
+    "messageSnapshots": [],
+    "call": null,
+    "cleanContent": "https://bsky.app/profile/miranii.bsky.social/post/3mix6r2wpnk23"
+}
+{
+    "channelId": "1495621085620731914",
+    "guildId": "1070194376980058153",
+    "id": "1495621474822652065",
+    "createdTimestamp": 1776654346901,
+    "type": 0,
+    "system": false,
+    "content": "https://bsky.app/profile/titanogoro.newgrounds.com/post/3mjpwhzun422u",
+    "authorId": "267687811375693825",
+    "pinned": false,
+    "tts": false,
+    "nonce": null,
+    "embeds": [
+        {
+            "type": "rich",
+            "url": "https://bsky.app/profile/titanogoro.newgrounds.com/post/3mjpwhzun422u",
+            "description": "towering presence",
+            "color": 1148414,
+            "timestamp": "2026-04-17T22:02:47.707000+00:00",
+            "fields": [
+                {
+                    "name": "Reposts",
+                    "value": "710",
+                    "inline": true
+                },
+                {
+                    "name": "Likes",
+                    "value": "3380",
+                    "inline": true
+                }
+            ],
+            "author": {
+                "name": "Titanogoro (@titanogoro.newgrounds.com)",
+                "url": "https://bsky.app/profile/titanogoro.newgrounds.com/post/3mjpwhzun422u",
+                "icon_url": "https://cdn.bsky.app/img/avatar/plain/did:plc:ydwty43ivdls4yo3ipdr7knr/bafkreidiyjoxeokpbvfkjgbzpq67zi2wplnfb22q3k6qqtikzcoj7uoqwa",
+                "proxy_icon_url": "https://images-ext-1.discordapp.net/external/6tOgfYkqT-n7SBQ0p4yQG-_x7saOia0ig-sIvm3m7Rk/https/cdn.bsky.app/img/avatar/plain/did%3Aplc%3Aydwty43ivdls4yo3ipdr7knr/bafkreidiyjoxeokpbvfkjgbzpq67zi2wplnfb22q3k6qqtikzcoj7uoqwa"
+            },
+            "image": {
+                "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ydwty43ivdls4yo3ipdr7knr/bafkreihgdxlv2vxkrg4w3tn3mmlgolwyj5mvlwii64w3lgqtk6ye5w3wt4",
+                "proxy_url": "https://images-ext-1.discordapp.net/external/Ce18VRZwb1yrfzU4M195LptPESvRdZi4PVGAXfbIPqc/https/cdn.bsky.app/img/feed_fullsize/plain/did%3Aplc%3Aydwty43ivdls4yo3ipdr7knr/bafkreihgdxlv2vxkrg4w3tn3mmlgolwyj5mvlwii64w3lgqtk6ye5w3wt4",
+                "width": 2000,
+                "height": 2000,
+                "content_type": "image/webp",
+                "placeholder": "p0gOFwJQqYaNeZZ2eHeHaIeJR/ioev4C",
+                "placeholder_version": 1,
+                "flags": 0
+            },
+            "footer": {
+                "text": "Bluesky",
+                "icon_url": "https://cdn.discordapp.com/assets/embeds/icons/bluesky.webp",
+                "proxy_icon_url": "https://images-ext-1.discordapp.net/external/UhwPvyV1O8aWxEr7ReZR9vptdtffdTbCAQ6JbCy9gA0/https/cdn.discordapp.com/assets/embeds/icons/bluesky.webp"
+            }
+        }
+    ],
+    "components": [],
+    "attachments": [],
+    "stickers": [],
+    "position": null,
+    "roleSubscriptionData": null,
+    "resolved": null,
+    "editedTimestamp": null,
+    "mentions": {
+        "everyone": false,
+        "users": [],
+        "roles": [],
+        "crosspostedChannels": [],
+        "repliedUser": null,
+        "members": [],
+        "channels": []
+    },
+    "webhookId": null,
+    "groupActivityApplicationId": null,
+    "applicationId": null,
+    "activity": null,
+    "flags": 0,
+    "reference": null,
+    "interactionMetadata": null,
+    "interaction": null,
+    "poll": null,
+    "messageSnapshots": [],
+    "call": null,
+    "cleanContent": "https://bsky.app/profile/titanogoro.newgrounds.com/post/3mjpwhzun422u"
+}
+{
+    "channelId": "1495621085620731914",
+    "guildId": "1070194376980058153",
+    "id": "1495621189790601237",
+    "createdTimestamp": 1776654278944,
+    "type": 0,
+    "system": false,
+    "content": "https://x.com/Threeguer/status/2045890272383684896?s=20",
+    "authorId": "267687811375693825",
+    "pinned": false,
+    "tts": false,
+    "nonce": null,
+    "embeds": [
+        {
+            "type": "rich",
+            "url": "https://twitter.com/Threeguer/status/2045890272383684896?s=20",
+            "description": "之前一直想画个圣女来着\\.\\.\\.）",
+            "color": 1942002,
+            "timestamp": "2026-04-19T15:40:26.396000+00:00",
+            "author": {
+                "name": "三咕儿 (@Threeguer)",
+                "url": "https://twitter.com/Threeguer"
+            },
+            "image": {
+                "url": "https://pbs.twimg.com/media/HGR2INYacAAhUKh.jpg:large",
+                "proxy_url": "https://images-ext-1.discordapp.net/external/wIJhsX1eDlpP85BXXweiXhi1veaZdI5zyrHW86dIRmk/https/pbs.twimg.com/media/HGR2INYacAAhUKh.jpg%3Alarge",
+                "width": 1448,
+                "height": 2048,
+                "content_type": "image/jpeg",
+                "placeholder": "9/cFBQCV7Id4+GqFd2lpmWtBcAam",
+                "placeholder_version": 1,
+                "flags": 0
+            },
+            "footer": {
+                "text": "X",
+                "icon_url": "https://abs.twimg.com/responsive-web/client-web/icon-default.522d363a.png",
+                "proxy_icon_url": "https://images-ext-1.discordapp.net/external/PTMEN2KUDPVc1f15BqpREEpYn-iIisxHLwkH_jLnaPo/https/abs.twimg.com/responsive-web/client-web/icon-default.522d363a.png"
+            }
+        }
+    ],
+    "components": [],
+    "attachments": [],
+    "stickers": [],
+    "position": null,
+    "roleSubscriptionData": null,
+    "resolved": null,
+    "editedTimestamp": null,
+    "mentions": {
+        "everyone": false,
+        "users": [],
+        "roles": [],
+        "crosspostedChannels": [],
+        "repliedUser": null,
+        "members": [],
+        "channels": []
+    },
+    "webhookId": null,
+    "groupActivityApplicationId": null,
+    "applicationId": null,
+    "activity": null,
+    "flags": 0,
+    "reference": null,
+    "interactionMetadata": null,
+    "interaction": null,
+    "poll": null,
+    "messageSnapshots": [],
+    "call": null,
+    "cleanContent": "https://x.com/Threeguer/status/2045890272383684896?s=20"
+}
